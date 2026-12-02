@@ -56,4 +56,4 @@ Founder & full-stack engineer — product, backend & integration engineering, th
 
 ---
 
-<sub>© TapCards LLC. "Connect" and its branding belong to TapCards LLC. This case study is for portfolio purposes.</sub>
+<sub>Built & operated by me, founder of TapCards LLC.</sub>
