@@ -52,7 +52,7 @@ Campaigns with daily sending limits and paced delivery · chatbots & auto-reply 
 
 ## My role
 
-Founder of TapCards LLC. I lead the product, customisation, integration engineering, the Node↔Laravel bridge, deployment, and ongoing production ops.
+Founder, TapCards LLC. I lead the product, customisation, integration engineering, the Node↔Laravel bridge, deployment, and ongoing production ops.
 
 ## More
 
